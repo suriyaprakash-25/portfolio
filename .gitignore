@@ -36,4 +36,8 @@ next-env.d.ts
 # local recordings / large media (not part of the site)
 *.mp4
 *.mov
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
